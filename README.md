@@ -1,4 +1,4 @@
-# hypelife_weaponaction
+# weaponaction
 
 A FiveM resource that shows text above a player in the game.
 
@@ -12,11 +12,11 @@ Open the config file and set the distance to the value you want, then restart th
 
 ## Installation
 
-1. Copy the `hypelife_weaponaction` folder into your server's `resources` folder.
+1. Copy the `weaponaction` folder into your server's `resources` folder.
 2. Add this line to your `server.cfg`:
 
 ```
-ensure hypelife_weaponaction
+ensure weaponaction
 ```
 
 3. Restart the server.
